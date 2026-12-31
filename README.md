@@ -1,6 +1,6 @@
 ### Ilia Rakin
 
-Junior IT Engineer in Espoo, Finland. BEng in Industrial Information Technology.
+IT Engineer in Espoo, Finland. BEng in Industrial Information Technology.
 
 I work across hardware, software and infrastructure: web and iOS apps, automation scripts, and my own IT service, [Laiteapu](https://laiteapu.com).
 
